@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MONOCHROME — considered essentials for everyday living. Minimalist clothing for everyone.">
+  <title>MONOCHROME — Less, but better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS ABOVE ₹2,999</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Monochrome home">MONOCHROME<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our approach</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Less, but<br><em>better.</em></h1>
+        <p class="hero-description">Considered essentials. Clean silhouettes. A quieter kind of confidence.</p>
+        <a class="button button-light" href="#shop">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Minimal black-and-white fashion editorial"></div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <p class="eyebrow">A STUDY IN SIMPLICITY</p>
+      <h2>Designed to be worn.<br><span>Made to stay.</span></h2>
+      <p>We believe great style doesn't need to shout. MONOCHROME brings together versatile pieces, thoughtful details and timeless shapes for everyday life.</p>
+    </section>
+
+    <section class="shop section-wrap" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Everyday essentials</h2></div><p class="muted">A considered wardrobe, one piece at a time.</p></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="statement">
+      <p class="eyebrow">THE MONOCHROME POINT OF VIEW</p>
+      <h2>Good design is<br><em>never loud.</em></h2>
+      <a href="#shop" class="text-link">Find your everyday uniform <span>↗</span></a>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div><p class="eyebrow">SAY HELLO</p><h2>We're listening.</h2><p class="muted">Questions about a piece, an order or a collaboration? Send us a note.</p></div>
+      <form id="contactForm">
+        <label for="contactName">Name</label><input id="contactName" name="name" autocomplete="name" required placeholder="Your name">
+        <label for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="4" required placeholder="How can we help?"></textarea>
+        <button class="button button-dark" type="submit">Prepare email <span>↗</span></button>
+        <p class="form-note">This demo opens your email app. Connect a form service before launch to receive messages online.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="wordmark" href="#home">MONOCHROME<span>.</span></a><p>Minimal by design. Made for everyday.</p><span>© <span id="year"></span> MONOCHROME</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button id="closeCart" class="close-button" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes are calculated at checkout.</p><button class="button button-dark checkout-button" id="checkoutButton">Continue to checkout</button><small>Demo store: checkout is not connected to payments.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
